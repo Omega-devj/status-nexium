@@ -1,94 +1,150 @@
 {
-  "genereA": "2026-12-25T19:01:21.608Z",
-  "etat": "degrade",
-  "resume": "Maintenance terminée et services rétablis",
+  "genereA": "2026-12-25T23:24:45.967Z",
+  "etat": "panne",
+  "resume": "Mise a jour du client injoignable",
   "composants": [
     {
       "cle": "client",
       "nom": "Mise a jour du client",
       "detail": "Le fichier que chaque client retelecharge au demarrage",
       "critique": true,
-      "latenceMs": 755,
-      "info": "v206",
-      "etat": "operationnel",
-      "_echecs": 0,
-      "verifieA": "2026-12-25T19:01:21.608Z"
+      "latenceMs": 83,
+      "etat": "panne",
+      "pourquoi": "reponse HTTP 503",
+      "_echecs": 1,
+      "verifieA": "2026-12-25T23:24:45.967Z"
     },
     {
       "cle": "blocklist",
       "nom": "Protection des liens",
       "detail": "La base de domaines malveillants",
       "critique": true,
-      "latenceMs": 970,
+      "latenceMs": 1281,
       "info": "439 295 domaines",
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-25T19:01:21.608Z"
+      "verifieA": "2026-12-25T23:24:45.967Z"
     },
     {
       "cle": "banlist",
       "nom": "Liste de bannissement",
       "detail": "Le verrou des comptes bannis",
       "critique": false,
-      "latenceMs": 116,
+      "latenceMs": 240,
       "info": "1 entree(s)",
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-25T19:01:21.608Z"
+      "verifieA": "2026-12-25T23:24:45.967Z"
     },
     {
       "cle": "changelog",
       "nom": "Notes de version",
       "detail": "Ce que le client affiche apres une mise a jour",
       "critique": false,
-      "latenceMs": 245,
+      "latenceMs": 334,
       "info": "38 version(s)",
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-25T19:01:21.608Z"
+      "verifieA": "2026-12-25T23:24:45.967Z"
     },
     {
       "cle": "musique",
       "nom": "Bibliotheque musicale",
       "detail": "Les pistes proposees dans Nexium Music",
       "critique": false,
-      "latenceMs": 129,
-      "etat": "operationnel",
-      "_echecs": 0,
-      "verifieA": "2026-12-25T19:01:21.608Z"
+      "latenceMs": 10,
+      "etat": "panne",
+      "pourquoi": "reponse HTTP 503",
+      "_echecs": 1,
+      "verifieA": "2026-12-25T23:24:45.967Z"
     },
     {
       "cle": "sponsor",
       "nom": "Partenariats",
       "detail": "Le contenu de la page Sponsor",
       "critique": false,
-      "latenceMs": 150,
-      "etat": "operationnel",
-      "_echecs": 0,
-      "verifieA": "2026-12-25T19:01:21.608Z"
+      "latenceMs": 10,
+      "etat": "panne",
+      "pourquoi": "reponse HTTP 503",
+      "_echecs": 1,
+      "verifieA": "2026-12-25T23:24:45.967Z"
     },
     {
       "cle": "alertes",
       "nom": "Alertes et administration",
       "detail": "Ce qui fait apparaitre un bandeau dans le client",
       "critique": true,
-      "latenceMs": 1224,
+      "latenceMs": 1670,
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-25T19:01:21.608Z"
+      "verifieA": "2026-12-25T23:24:45.967Z"
     },
     {
       "cle": "signalements",
       "nom": "Signalements",
       "detail": "L envoi d un domaine suspect depuis le client",
       "critique": false,
-      "latenceMs": 293,
+      "latenceMs": 239,
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-25T19:01:21.608Z"
+      "verifieA": "2026-12-25T23:24:45.967Z"
     }
   ],
   "incidents": [
+    {
+      "id": "2026-12-25-client",
+      "auto": true,
+      "composant": "client",
+      "titre": "Mise a jour du client injoignable",
+      "gravite": "majeur",
+      "etat": "enquete",
+      "debut": "2026-12-25T23:24:45.967Z",
+      "fin": null,
+      "resume": "Detecte automatiquement : reponse HTTP 503",
+      "maj": [
+        {
+          "a": "2026-12-25T23:24:45.967Z",
+          "etat": "enquete",
+          "texte": "reponse HTTP 503"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-musique",
+      "auto": true,
+      "composant": "musique",
+      "titre": "Bibliotheque musicale injoignable",
+      "gravite": "mineur",
+      "etat": "enquete",
+      "debut": "2026-12-25T23:24:45.967Z",
+      "fin": null,
+      "resume": "Detecte automatiquement : reponse HTTP 503",
+      "maj": [
+        {
+          "a": "2026-12-25T23:24:45.967Z",
+          "etat": "enquete",
+          "texte": "reponse HTTP 503"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-sponsor",
+      "auto": true,
+      "composant": "sponsor",
+      "titre": "Partenariats injoignable",
+      "gravite": "mineur",
+      "etat": "enquete",
+      "debut": "2026-12-25T23:24:45.967Z",
+      "fin": null,
+      "resume": "Detecte automatiquement : reponse HTTP 503",
+      "maj": [
+        {
+          "a": "2026-12-25T23:24:45.967Z",
+          "etat": "enquete",
+          "texte": "reponse HTTP 503"
+        }
+      ]
+    },
     {
       "id": "2026-11-16-blocklist",
       "auto": true,
