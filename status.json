@@ -1,5 +1,5 @@
 {
-  "genereA": "2026-12-29T16:39:19.040Z",
+  "genereA": "2026-12-29T22:23:44.355Z",
   "etat": "degrade",
   "resume": "Maintenance terminée et services rétablis",
   "composants": [
@@ -8,22 +8,22 @@
       "nom": "Mise a jour du client",
       "detail": "Le fichier que chaque client retelecharge au demarrage",
       "critique": true,
-      "latenceMs": 707,
+      "latenceMs": 806,
       "info": "v206",
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-29T16:39:19.040Z"
+      "verifieA": "2026-12-29T22:23:44.355Z"
     },
     {
       "cle": "blocklist",
       "nom": "Protection des liens",
       "detail": "La base de domaines malveillants",
       "critique": true,
-      "latenceMs": 878,
+      "latenceMs": 1341,
       "info": "439 295 domaines",
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-29T16:39:19.040Z"
+      "verifieA": "2026-12-29T22:23:44.355Z"
     },
     {
       "cle": "banlist",
@@ -34,48 +34,48 @@
       "info": "1 entree(s)",
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-29T16:39:19.040Z"
+      "verifieA": "2026-12-29T22:23:44.355Z"
     },
     {
       "cle": "changelog",
       "nom": "Notes de version",
       "detail": "Ce que le client affiche apres une mise a jour",
       "critique": false,
-      "latenceMs": 112,
+      "latenceMs": 168,
       "info": "38 version(s)",
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-29T16:39:19.040Z"
+      "verifieA": "2026-12-29T22:23:44.355Z"
     },
     {
       "cle": "musique",
       "nom": "Bibliotheque musicale",
       "detail": "Les pistes proposees dans Nexium Music",
       "critique": false,
-      "latenceMs": 141,
+      "latenceMs": 147,
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-29T16:39:19.040Z"
+      "verifieA": "2026-12-29T22:23:44.355Z"
     },
     {
       "cle": "sponsor",
       "nom": "Partenariats",
       "detail": "Le contenu de la page Sponsor",
       "critique": false,
-      "latenceMs": 175,
+      "latenceMs": 144,
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-29T16:39:19.040Z"
+      "verifieA": "2026-12-29T22:23:44.355Z"
     },
     {
       "cle": "alertes",
       "nom": "Alertes et administration",
       "detail": "Ce qui fait apparaitre un bandeau dans le client",
       "critique": true,
-      "latenceMs": 811,
+      "latenceMs": 1490,
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-29T16:39:19.040Z"
+      "verifieA": "2026-12-29T22:23:44.355Z"
     },
     {
       "cle": "signalements",
@@ -85,7 +85,7 @@
       "latenceMs": 295,
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-29T16:39:19.040Z"
+      "verifieA": "2026-12-29T22:23:44.355Z"
     }
   ],
   "incidents": [
