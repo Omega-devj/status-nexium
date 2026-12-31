@@ -1,5 +1,5 @@
 {
-  "genereA": "2026-12-30T22:51:34.536Z",
+  "genereA": "2026-12-31T03:12:08.317Z",
   "etat": "degrade",
   "resume": "Maintenance terminée et services rétablis",
   "composants": [
@@ -8,84 +8,84 @@
       "nom": "Mise a jour du client",
       "detail": "Le fichier que chaque client retelecharge au demarrage",
       "critique": true,
-      "latenceMs": 797,
+      "latenceMs": 782,
       "info": "v206",
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-30T22:51:34.536Z"
+      "verifieA": "2026-12-31T03:12:08.317Z"
     },
     {
       "cle": "blocklist",
       "nom": "Protection des liens",
       "detail": "La base de domaines malveillants",
       "critique": true,
-      "latenceMs": 1372,
+      "latenceMs": 1122,
       "info": "439 295 domaines",
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-30T22:51:34.536Z"
+      "verifieA": "2026-12-31T03:12:08.317Z"
     },
     {
       "cle": "banlist",
       "nom": "Liste de bannissement",
       "detail": "Le verrou des comptes bannis",
       "critique": false,
-      "latenceMs": 146,
+      "latenceMs": 116,
       "info": "1 entree(s)",
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-30T22:51:34.536Z"
+      "verifieA": "2026-12-31T03:12:08.317Z"
     },
     {
       "cle": "changelog",
       "nom": "Notes de version",
       "detail": "Ce que le client affiche apres une mise a jour",
       "critique": false,
-      "latenceMs": 167,
+      "latenceMs": 133,
       "info": "38 version(s)",
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-30T22:51:34.536Z"
+      "verifieA": "2026-12-31T03:12:08.317Z"
     },
     {
       "cle": "musique",
       "nom": "Bibliotheque musicale",
       "detail": "Les pistes proposees dans Nexium Music",
       "critique": false,
-      "latenceMs": 147,
+      "latenceMs": 148,
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-30T22:51:34.536Z"
+      "verifieA": "2026-12-31T03:12:08.317Z"
     },
     {
       "cle": "sponsor",
       "nom": "Partenariats",
       "detail": "Le contenu de la page Sponsor",
       "critique": false,
-      "latenceMs": 142,
+      "latenceMs": 170,
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-30T22:51:34.536Z"
+      "verifieA": "2026-12-31T03:12:08.317Z"
     },
     {
       "cle": "alertes",
       "nom": "Alertes et administration",
       "detail": "Ce qui fait apparaitre un bandeau dans le client",
       "critique": true,
-      "latenceMs": 1478,
+      "latenceMs": 1346,
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-30T22:51:34.536Z"
+      "verifieA": "2026-12-31T03:12:08.317Z"
     },
     {
       "cle": "signalements",
       "nom": "Signalements",
       "detail": "L envoi d un domaine suspect depuis le client",
       "critique": false,
-      "latenceMs": 211,
+      "latenceMs": 348,
       "etat": "operationnel",
       "_echecs": 0,
-      "verifieA": "2026-12-30T22:51:34.536Z"
+      "verifieA": "2026-12-31T03:12:08.317Z"
     }
   ],
   "incidents": [
